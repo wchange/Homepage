@@ -7,6 +7,13 @@
     <language>zh-CN</language>
     <atom:link href="https://sealshark.cn/devlog/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>第三章阶段性测试进入尾声</title>
+      <link>https://sealshark.cn/devlog/2026-12-03-seal-mirror/</link>
+      <guid isPermaLink="true">https://sealshark.cn/devlog/2026-12-03-seal-mirror/</guid>
+      <description>第三章的阶段性测试接近尾声了。给豹豹加一面能照出倒影的镜子，没想到牵出了好几样新工作。</description>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>第三章开发进入尾声</title>
       <link>https://sealshark.cn/devlog/2026-11-25-chapter-three/</link>
       <guid isPermaLink="true">https://sealshark.cn/devlog/2026-11-25-chapter-three/</guid>

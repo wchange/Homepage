@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://sealshark.cn/en/devlog/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>This round of Chapter 3 testing is nearly complete</title>
+      <link>https://sealshark.cn/en/devlog/2026-12-03-seal-mirror/</link>
+      <guid isPermaLink="true">https://sealshark.cn/en/devlog/2026-12-03-seal-mirror/</guid>
+      <description>This round of Chapter 3 testing is nearly done. Giving Seal a working mirror turned out to be quite a bit more work than we expected.</description>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Chapter 3 is nearing the finish line</title>
       <link>https://sealshark.cn/en/devlog/2026-11-25-chapter-three/</link>
       <guid isPermaLink="true">https://sealshark.cn/en/devlog/2026-11-25-chapter-three/</guid>
